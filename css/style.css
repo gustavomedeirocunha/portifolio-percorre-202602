@@ -1,0 +1,35 @@
+body {
+    background-color: #222831;
+}
+header {
+    text-align: center;
+    font-size:larger;
+}
+nav{
+    color: #DFD0B8;
+    text-decoration: none;
+}
+#home {
+    background-color: #222831;
+    color: #DFD0B8;
+    text-align: center;
+    float: left;
+    height: 750px;
+    width: 76%;
+    font-size:x-large;
+}
+#dev {
+    background-color: #222831;
+    padding: 5%;
+}
+#photo {
+    background-color: #222831;
+    float: right;
+    height: 750px;
+    width: 24%;
+    font-size:x-large;
+}
+#sla {
+    background-color: #393E46 ;
+    height: 1250px;
+}
