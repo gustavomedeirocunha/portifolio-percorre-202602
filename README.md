@@ -76,5 +76,5 @@ git clone https://github.com/gumedeiroscunha/NOME-DO-REPOSITORIO.git
 ## Contato
 
 - E-mail: gumedeiroscunha2@gmail.com
-- GitHub: [gumedeiroscunha](https://github.com/gumedeiroscunha)
+- GitHub: [gustavomedeirocunha](https://github.com/gustavomedeirocunha)
 - Instagram: [@gustavo_medeiros_cunha](https://www.instagram.com/gustavo_medeiros_cunha/)
