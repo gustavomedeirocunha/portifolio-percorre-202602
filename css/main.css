@@ -625,7 +625,7 @@ body {
     background: var(--azul-escuro);
 }
 
-/* ===== Animação de entrada (JS adiciona .visivel) ===== */
+/* ===== Animação de entrada (JS adiciona .visivel) ==== */
 .reveal {
     opacity: 0;
     transform: translateY(32px);

@@ -2,7 +2,7 @@
 
 Portfólio pessoal de uma página, feito para apresentar quem eu sou, as tecnologias que estudo, meus projetos e formas de contato.
 
----
+----
 
 ## Sobre o projeto
 

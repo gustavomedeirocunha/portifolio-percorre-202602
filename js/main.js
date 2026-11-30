@@ -197,7 +197,7 @@ if (skillsTrack && skillsDots && skillsPrev && skillsNext) {
 
 iniciarReveal();
 
-// ===== Efeito de digitação no subtítulo =====
+// ===== Efeito de digitação no subtítulo ====
 const digitando = document.getElementById("digitando");
 if (digitando && !reduzMovimento) {
     const texto = digitando.textContent;
