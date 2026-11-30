@@ -4,46 +4,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio de Gustavo Cunha</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Gustavo Medeiros Cunha | Portfólio</title>
+    <meta name="description" content="Portfólio de Gustavo Medeiros Cunha, estudante de Desenvolvimento Web.">
+    <link rel="stylesheet" href="CSS/main.css">
+    <link rel="icon" href="./img/gustavo.png" type="image/png">
+    <!-- Linkagem com o site para os icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <h3>
-                <a href="#home">Inicio</a>
-                <a href="#">Sobre Mim</a>
-                <a href="#">Skills</a>
-                <a href="#">Projetos</a>
-                <a href="#">Contato</a>
-            </h3>
-
+    <header class="header" id="header">
+        <nav class="nav" aria-label="Navegação principal">
+            <div class="navbar-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#skills">Skills</a>
+                <a href="#contatos">Contato</a>
+            </div>
         </nav>
-        <hr>
+
+        <div class="header-icones">
+            <a href="https://github.com/gustavomedeirocunha" class="link-github" target="_blank" rel="noopener" aria-label="GitHub"><i
+                    class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/gustavo-medeiros-cunha" class="link-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+                    class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/gustavo_medeiros_cunha/" class="link-instagram" target="_blank" rel="noopener" aria-label="Instagram"><i
+                    class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/5511916779092" class="link-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+                    class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:gustavomedeiroscunha2@gmail.com" class="link-email" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+        </div>
     </header>
-    <main>
-        <section id="home">
-            <section id="dev">
-                <h3 style="margin-top: 7%; float: left;"> Desenvolvedor Junior</h3>
-            </section>
 
-            <h1 style="font-size: 500%;">Gustavo Medeiros
-                Cunha
-            </h1>
-            <a href="https://wa.me/5511916779092?text=Ol%C3%A1%2C%20Tudo%20bem%3F" target="_blank" ><img src="./img/zap.png" alt="" width="25px" height="25px"></a>
-            <a href="https://instagram.com/gustavo_medeiros_cunha" target="_blank"><img src="./img/insta.png" alt="" width="27px" height="27px"></a>
-            <h4></h4>
+    <main class="main">
+        <!-- INÍCIO -->
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <p class="inicio-oi reveal">Oi, Eu sou</p>
+                <h1 class="inicio-nome reveal">Gustavo<br>Medeiros Cunha</h1>
+                <h2 class="inicio-subtitulo reveal">Estudante de <span class="destaque" id="digitando">Desenvolvimento
+                        Web</span></h2>
+                <div class="inicio-botoes reveal">
+                    <a href="#projetos" class="btn-contorno">Projetos</a>
+                    <a href="#contatos" class="btn-contorno">Contato</a>
+                </div>
+            </div>
         </section>
 
-        <section id="photo">
-            <img src="./img/foot.png" style="float: right; width: 572px;">
+        <!-- SOBRE MIM -->
+        <section class="sobre" id="sobre">
+            <div class="sobre-foto reveal">
+                <img src="./img/gustavo.png" alt="Foto de Gustavo Medeiros Cunha sorrindo, de camiseta branca">
+            </div>
+
+            <div class="sobre-texto reveal">
+                <h2 class="titulo-secao-azul">Sobre Mim</h2>
+                <p>Curso Informática para Internet na ETEC e desenvolvimento web no Instituto Percorre. Gosto de
+                    transformar uma ideia em algo que funciona na tela, do HTML ao banco de dados.</p>
+                <p>Tenho certificados em TI e em matemática, e a lógica é o que mais me ajuda a programar. Quero
+                    ingressar na área de informática, como técnico em TI ou engenheiro de software.</p>
+                <span class="sobre-linha"></span>
+            </div>
         </section>
 
-        <section id="sla">
-            ioasjdioasjd
+        <!-- SKILLS -->
+        <section class="skills" id="skills">
+            <div class="skills-topo reveal">
+                <h2 class="titulo-skills">Skills</h2>
+                <span class="skills-linha"></span>
+            </div>
+
+            <div class="skills-carrossel">
+          
+                <div class="skills-track" id="skillsTrack" tabindex="0" aria-label="Lista de skills"></div>
+
+                <div class="skills-controles">
+                    <div class="skills-dots" id="skillsDots" aria-label="Páginas do carrossel"></div>
+                    <div class="skills-setas">
+                        <button type="button" class="skills-seta" id="skillsPrev" aria-label="Skills anteriores">
+                            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="skills-seta" id="skillsNext" aria-label="Próximas skills">
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </section>
-        <footer></footer>
+
+        <!-- PROJETOS -->
+        <section class="projetos" id="projetos">
+            <div class="titulo-bloco reveal">
+                <h2 class="titulo-secao-azul">Projetos</h2>
+                <span class="titulo-linha"></span>
+            </div>
+
+            <div class="projetos-grid" id="projetosGrid"></div>
+        </section>
+
+        <!-- CONTATOS -->
+        <section class="contatos" id="contatos">
+            <div class="titulo-bloco reveal">
+                <h2 class="titulo-secao-azul">Contatos</h2>
+                <span class="titulo-linha"></span>
+            </div>
+
+            <div class="contatos-grid">
+                <a class="contato-card reveal link-email" href="#">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <span><b>E-mail</b><small>gumedeiroscunha2@gmail.com</small></span>
+                </a>
+                <a class="contato-card reveal link-github" href="https://github.com/gustavomedeirocunha" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <span><b>GitHub</b><small>gustavomedeirocunha</small></span>
+                </a>
+                <a class="contato-card reveal link-linkedin" href="https://www.linkedin.com/in/gustavo-medeiros-cunha" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    <span><b>Linkedin</b><small>Gustavo Medeiros Cunha</small></span>
+                </a>
+                <a class="contato-card reveal link-instagram" href="https://www.instagram.com/gustavo_medeiros_cunha/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    <span><b>Instagram</b><small>@gustavo_medeiros_cunha</small></span>
+                </a>
+                <a class="contato-card contato-whats reveal link-whatsapp" href="#" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    <span><b>WhatsApp</b><small>Chamar no WhatsApp</small></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-conteudo">
+            <h2 class="footer-nome">Gustavo Medeiros Cunha</h2>
+            <p class="footer-sub">Estudante de Desenvolvimento Web</p>
+            <p class="footer-direitos">© 2026 Gustavo Medeiros Cunha. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão de voltar ao topo -->
+    <button type="button" class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="./JS/main.js"></script>
 </body>
 
 </html>
