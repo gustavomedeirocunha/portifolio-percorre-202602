@@ -1,5 +1,5 @@
 // ===== Links de contato =====
-// Troque os valores abaixo pelos seus dados reais.
+
 const CONTATO = {
     email: "gumedeiroscunha2@gmail.com",
     github: "https://github.com/gustavomedeirocunha", 
@@ -18,7 +18,6 @@ ligar("linkedin", CONTATO.linkedin);
 ligar("instagram", CONTATO.instagram);
 ligar("whatsapp", "https://wa.me/" + CONTATO.whatsNumero + "?text=" + encodeURIComponent(CONTATO.whatsMsg));
 
-// Evita injetar HTML vindo de texto
 const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ESCAPES[c]);
 
@@ -116,7 +115,7 @@ if (skillsTrack && skillsDots && skillsPrev && skillsNext) {
 
     const cards = skillsTrack.querySelectorAll(".skill-card");
 
-    // Largura de um card + espaço entre eles
+ 
     const passo = () => {
         const gap = parseFloat(getComputedStyle(skillsTrack).columnGap) || 0;
         return cards[0].offsetWidth + gap;
