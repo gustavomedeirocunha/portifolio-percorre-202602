@@ -42,9 +42,9 @@ O layout segue um estilo de currículo visual, com fundo azul pontilhado, seçõ
 ```
 portifolio-percorre-202602/
 ├── index.html
-├── CSS/
+├── css/
 │   └── main.css
-├── JS/
+├── js/
 │   └── main.js
 ├── img/
 │   ├── gustavo.png
@@ -56,7 +56,7 @@ portifolio-percorre-202602/
 
 ## Como editar
 
-No começo do arquivo `JS/main.js` ficam os dados do site:
+No começo do arquivo `js/main.js` ficam os dados do site:
 
 - `CONTATO`: e-mail, GitHub, LinkedIn, Instagram e número do WhatsApp
 - `SKILLS`: lista das skills do carrossel
@@ -67,7 +67,7 @@ No começo do arquivo `JS/main.js` ficam os dados do site:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/gumedeiroscunha/portifolio-percorre-202602.git
+git clone https://github.com/gustavomedeirocunha/portifolio-percorre-202602.git
 ```
 
 2. Abra a pasta no VS Code.
