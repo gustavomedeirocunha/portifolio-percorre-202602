@@ -40,7 +40,7 @@ O layout segue um estilo de currículo visual, com fundo azul pontilhado, seçõ
 ## Estrutura de pastas
 
 ```
-portfolio-gustavo/
+portifolio-percorre-202602/
 ├── index.html
 ├── CSS/
 │   └── main.css
