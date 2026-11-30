@@ -67,7 +67,7 @@ No começo do arquivo `JS/main.js` ficam os dados do site:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/gumedeiroscunha/NOME-DO-REPOSITORIO.git
+git clone https://github.com/gumedeiroscunha/portifolio-percorre-202602.git
 ```
 
 2. Abra a pasta no VS Code.
